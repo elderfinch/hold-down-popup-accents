@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Hold Accents (macOS-style)",
+  "version": "1.0",
+  "description": "Hold letters to pick accents (Portuguese default). Double-tap inserts two; long-hold shows mac-like accent menu.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content_script.js"],
+      "css": ["menu.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "options_page": "options.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
